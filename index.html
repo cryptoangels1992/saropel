@@ -170,13 +170,19 @@ footer{border-top:1px solid var(--line);padding-top:28px}
 .js .rv.prod{transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1),border-color .3s,box-shadow .3s}
 .js .rv.in{opacity:1;transform:none}}
 /* compact product-page cover */
-.top.mini{padding-top:92px}
+.top.mini{min-height:0;padding-top:92px;padding-bottom:0;justify-content:flex-start}
 .top.mini h1{font-size:clamp(28px,3.6vw,48px);line-height:1.3;margin-top:6px}
 .mini p{font-size:16px;margin-top:8px}
 .mini .bt{margin-top:16px}.mini .btn{min-height:44px}
 .mini .mh>div:first-child{padding-bottom:clamp(20px,3vw,32px);max-width:520px}
 .show{min-width:min(100%,260px);padding:12px 32px 0;background:radial-gradient(ellipse closest-side at 50% 100%,rgba(227,181,60,.3),transparent)}
 .show svg{width:auto!important;height:clamp(130px,17vw,185px)}
+.feat{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:28px;overflow:hidden}
+.feat div{background:var(--panel);padding:26px 28px;display:flex;flex-direction:column;gap:6px}
+.feat small{color:var(--gold);font-size:13px;display:inline-flex;align-items:center;gap:8px}
+.feat small::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--gg)}
+.feat b{font-size:clamp(17px,1.6vw,21px);font-weight:600;line-height:1.5}
+@media(max-width:860px){.feat{grid-template-columns:repeat(2,1fr)}.feat div{padding:20px}}
 </style>
 </head>
 <body>
@@ -210,7 +216,7 @@ footer{border-top:1px solid var(--line);padding-top:28px}
 </div>
 </header>
 
-<div class="marquee" aria-hidden="true"><div>پلی‌اتیلن<b>●</b>POLYETHYLENE<b>●</b>HDPE<b>●</b>بطری<b>●</b>BOTTLES<b>●</b>گالن<b>●</b>JERRYCANS<b>●</b>پلی‌اتیلن<b>●</b>POLYETHYLENE<b>●</b>HDPE<b>●</b>بطری<b>●</b>BOTTLES<b>●</b>گالن<b>●</b>JERRYCANS<b>●</b></div></div>
+<section class="w" style="padding-top:8px"><div class="feat"><div><small data-en="Capacity">ظرفیت</small><b data-en="500 ml to 5 L">از ۵۰۰ میلی‌لیتر تا ۵ لیتر</b></div><div><small data-en="Raw material">مواد اولیه</small><b data-en="HDPE and LDPE polyethylene">پلی‌اتیلن HDPE و LDPE</b></div><div><small data-en="Blow molding">تولید دمشی</small><b data-en="Even wall thickness">ضخامت یکنواخت دیواره</b></div><div><small data-en="Custom orders">سفارش اختصاصی</small><b data-en="Custom color and capacity">رنگ و ظرفیت دلخواه</b></div></div></section>
 
 <section id="about" class="w about">
 <h2 data-en="About Saropel">درباره ساروپل</h2>
